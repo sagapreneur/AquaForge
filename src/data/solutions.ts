@@ -63,7 +63,7 @@ export const SOLUTIONS: Solution[] = [
     description: 'Advanced MBR, SBR, and MBBR biological treatment plants turning domestic and commercial campus sewage into high-grade water for cooling towers, flushing, and landscaping.',
     longOverview: 'AquaForge Sewage Treatment Plants (STP) deliver modern biological wastewater treatment engineered specifically for industrial townships, IT parks, commercial complexes, hotels, and hospital campuses. Our systems utilize cutting-edge Membrane Bioreactors (MBR) or Sequential Batch Reactors (SBR) to provide compact, odorless, low-maintenance operations that turn sewage into reusable water compliant with the highest NGT/CPCB standards.',
     iconName: 'Building2',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80',
     typicalCapacityRange: '20 KLD to 10,000+ KLD',
     processPhases: [
       {
@@ -171,7 +171,7 @@ export const SOLUTIONS: Solution[] = [
     description: 'Complete integrated thermal and membrane ZLD systems combining High Recovery RO, Multiple Effect Evaporators (MEE), and ATFD / Crystallizers to achieve >98% water recovery.',
     longOverview: 'AquaForge Zero Liquid Discharge (ZLD) plants provide end-to-end engineering to ensure total water circularity and strict regulatory compliance for highly polluting industries in sensitive ecological zones. By harmonizing High-Efficiency Reverse Osmosis (HERO/DTRO), Multiple Effect Evaporation (MEE) or Mechanical Vapour Recompression (MVR), and Agitated Thin Film Dryers (ATFD), we recover 98%+ of wastewater as high-purity condensate while recovering solid dry salts for authorized disposal or reuse.',
     iconName: 'Recycle',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80',
     typicalCapacityRange: '10 KLD to 1,000+ KLD',
     processPhases: [
       {
@@ -225,7 +225,7 @@ export const SOLUTIONS: Solution[] = [
     description: 'Two-bed, mixed-bed, and modern chemical-free EDI systems delivering ultra-pure water with conductivity < 0.1 µS/cm and silica < 0.02 ppm for high-pressure boilers and electronics.',
     longOverview: 'AquaForge Demineralization (DM) plants utilize advanced strong acid cation (SAC), strong base anion (SBA), mixed bed polishers, or state-of-the-art Electrodeionization (EDI) modules to strip all dissolved mineral salts from process streams. Built with rubber-lined carbon steel (MSRL), FRP, or sanitary SS 316 vessels and corrosion-proof PVDF/PTFE internal distribution manifolds, our DM plants ensure unyielding steam boiler reliability.',
     iconName: 'Zap',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
     typicalCapacityRange: '500 LPH to 150,000 LPH',
     processPhases: [
       {
@@ -333,7 +333,7 @@ export const SOLUTIONS: Solution[] = [
     description: 'Heavy-duty clarification, multi-grade filtration, activated carbon adsorption, and softening plants designed for large industrial facilities, manufacturing utilities, and cooling towers.',
     longOverview: 'AquaForge Water Treatment Plants (WTP) transform challenging raw water sources (rivers, canals, lakes, and high-hardness borewells) into reliable, process-ready water. Combining flash mixing, High-Rate Solids Contact Clarifiers (HRSCC) or Tube Settlers, Multi-Grade Sand Filters (MGF), Activated Carbon Filters (ACF), and Ion Exchange Softening units, our WTP installations power utility operations with zero downtime.',
     iconName: 'Filter',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80',
     typicalCapacityRange: '10,000 LPH to 1,000,000+ LPH (24,000 KLD)',
     processPhases: [
       {

@@ -96,7 +96,7 @@ export const INDUSTRIES: Industry[] = [
     name: 'Chemical & Specialty Synthetics',
     subtitle: 'Corrosion-Resistant Systems for Aggressive Chemical Wastewaters',
     slug: 'chemical',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1000&q=80',
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1000&q=80',
     iconName: 'FlaskConical',
     description: 'Engineered with specialty metallurgy (SS 316L, 2205 Duplex, Hastelloy, Titanium) to safely treat and concentrate corrosive, toxic, and high-chloride chemical synthesis effluent.',
     waterChallenges: [
@@ -154,7 +154,7 @@ export const INDUSTRIES: Industry[] = [
     name: 'Automotive & Heavy Engineering',
     subtitle: 'Paint Shop DI Water, Electroplating Rinse & Oily Wastewater Treatment',
     slug: 'automotive',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1000&q=80',
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1000&q=80',
     iconName: 'Car',
     description: 'Turnkey treatment systems for cathodic electrodeposition (CED) paint shops, machining coolant emulsions, phosphating rinse lines, and automotive campus sewage recycling.',
     waterChallenges: [
@@ -183,7 +183,7 @@ export const INDUSTRIES: Industry[] = [
     name: 'Pulp & Paper Manufacturing',
     subtitle: 'High-Volume Lignin & Color Removal and Process Water Clarification',
     slug: 'paper',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1000&q=80',
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1000&q=80',
     iconName: 'FileText',
     description: 'High-capacity clarification, anaerobic digestion, and advanced bio-polishing systems designed to handle massive volumes of fiber-laden, black liquor, and bleaching wastewater.',
     waterChallenges: [
@@ -241,7 +241,7 @@ export const INDUSTRIES: Industry[] = [
     name: 'Hospitality & Commercial SEZs',
     subtitle: 'Odorless In-Building STP & High-Recovery Cooling Tower Water Recycling',
     slug: 'hospitality',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1000&q=80',
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1000&q=80',
     iconName: 'Building',
     description: 'Compact, silent, odor-free packaged sewage treatment and softening plants tailored for luxury hotels, commercial IT parks, and high-rise developments.',
     waterChallenges: [

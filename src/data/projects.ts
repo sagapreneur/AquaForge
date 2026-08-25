@@ -32,7 +32,7 @@ export const PROJECTS: ProjectInstallation[] = [
     industry: 'Industrial Township & Automotive SEZ',
     location: 'Chakan Industrial Township, Pune, Maharashtra',
     year: '2023',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80',
     challenge: 'A massive 150-acre industrial automotive manufacturing campus with 12,000 workers required an odorless, energy-efficient STP capable of handling high morning peak flows and recycling 100% of treated water for cooling towers and landscaping.',
     solutionDelivered: 'AquaForge installed a twin-basin SBR plant with stainless steel motorized decanters, fine-bubble EPDM diffuser grids, turbo aeration blowers, and automatic ozone polishing skids.',
     keyMetrics: [
@@ -78,7 +78,7 @@ export const PROJECTS: ProjectInstallation[] = [
     industry: 'Specialty Chemical Manufacturing',
     location: 'Dahej SEZ, Gujarat',
     year: '2023',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80',
     challenge: 'High-chloride (35,000 ppm Cl-) synthesis wastewater with high thermal scaling tendencies caused rapid fouling and corrosion in standard stainless steel evaporators.',
     solutionDelivered: 'Designed a high-pressure 120-bar DTRO system to pre-concentrate effluent up to 70,000 ppm TDS, followed by a 2205 Duplex Stainless Steel forced circulation evaporator and heavy-duty ATFD.',
     keyMetrics: [
@@ -101,7 +101,7 @@ export const PROJECTS: ProjectInstallation[] = [
     industry: 'Food Processing & Beverages',
     location: 'Baddi Industrial Area, Himachal Pradesh',
     year: '2024',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80',
     challenge: 'Monsoon flash flooding caused raw river water turbidity to fluctuate wildly between 15 NTU and 450 NTU, disrupting beverage production and causing frequent softener fouling.',
     solutionDelivered: 'Installed an automated high-rate Lamella clarifier with proportional coagulant dosing, followed by dual-media quartz/anthracite pressure filters, coconut shell carbon beds, and duplex automated water softeners.',
     keyMetrics: [
@@ -170,7 +170,7 @@ export const PROJECTS: ProjectInstallation[] = [
     industry: 'Automotive Component Manufacturing',
     location: 'Ludhiana Auto Cluster, Punjab',
     year: '2024',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80',
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80',
     challenge: 'Automotive stamping and electrodeposition paint facility discharged oily coolant emulsions and phosphate rinse water with heavy zinc and nickel content.',
     solutionDelivered: 'Turnkey ETP combining chemical emulsion cracking, high-efficiency DAF clarification, biological polishing, and double-pass RO for spot-free paint rinsing.',
     keyMetrics: [

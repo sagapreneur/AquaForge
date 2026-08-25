@@ -17,7 +17,7 @@ export const PRODUCTS: Product[] = [
     galleryImages: [
       'https://images.unsplash.com/photo-1581092160607-ee22621dd758?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1584992236310-6edddc08acff?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'
+      'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80'
     ],
     specifications: {
       capacity: '100 KLD (4,200 LPH @ 75% Recovery)',
@@ -100,9 +100,9 @@ export const PRODUCTS: Product[] = [
     application: 'Major manufacturing complexes, SEZs, chemical hubs, and refinery utility water.',
     shortDescription: 'Industrial scale 500 KLD reverse osmosis system featuring dual high-pressure pump redundancy and advanced anti-fouling protocols.',
     fullDescription: 'The AF-RO-500 is AquaForge\'s flagship heavy-industrial desalination skid. Designed for continuous 24/7/365 production, it incorporates dual duty/standby high-pressure pumping units, automated chemical dosing synchronization, and complete SCADA integration.',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=800&q=80',
     galleryImages: [
-      'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80'
+      'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80'
     ],
     specifications: {
       capacity: '500 KLD (21,000 LPH)',
@@ -221,8 +221,8 @@ export const PRODUCTS: Product[] = [
     application: 'Large-scale textile processing, specialty chemical parks, agrochemical and bulk drug manufacturing.',
     shortDescription: '500 KLD industrial effluent treatment plant with Dissolved Air Flotation (DAF), Fenton advanced oxidation, biological nitrification, and auto sludge handling.',
     fullDescription: 'The AF-ETP-500 handles complex, fluctuating industrial waste streams with high refractory COD and oil/grease content. Equipped with high-efficiency DAF skids for suspended solids and free-oil stripping, followed by catalytic advanced oxidation and MBBR biological treatment.',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '500 KLD (21 m³/hr)',
       material: 'Reinforced Concrete / Heavy Epoxy-Lined Structural Steel & SS 316 Piping',
@@ -254,8 +254,8 @@ export const PRODUCTS: Product[] = [
     application: 'Industrial estates, major chemical corridors, integrated textile mills, and mega food parks.',
     shortDescription: 'Turnkey 1 MLD industrial ETP plant with automated sludge thickening centrifuges, DAF units, biological reactors, and complete SCADA automation.',
     fullDescription: 'Custom-engineered for large industrial campuses and shared CETP/ETP infrastructures, the AF-ETP-1000 combines massive hydraulic capacity with rigorous multi-stage biological and chemical oxidation to deliver guaranteed discharge and recycling readiness.',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '1,000 KLD (1 MLD)',
       material: 'Reinforced Cement Concrete (RCC M30 Grade) + Epoxy Coatings + SS316 Accessories',
@@ -287,8 +287,8 @@ export const PRODUCTS: Product[] = [
     application: 'Industrial wastewater biological upgrading, brewery effluent, and dairy wastewater.',
     shortDescription: 'Prefabricated containerized MBBR reactor skid with self-cleaning non-clogging fluidized media and fine bubble aeration grid.',
     fullDescription: 'The AF-MBBR-200 provides plug-and-play biological treatment in a compact modular container. Virgin polypropylene biomedia carriers fluidize continuously within the aeration basin, cultivating dense biofilm colonies that digest dissolved organics with zero sludge recycling needed.',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '200 KLD (8.3 m³/hr)',
       material: 'Cor-Ten Steel Container Skid with Epoxy Phenolic Internal Lining',
@@ -322,8 +322,8 @@ export const PRODUCTS: Product[] = [
     application: 'Industrial township quarters, commercial corporate parks, hospitals, and hotels.',
     shortDescription: 'Odorless, modular, prefabricated STP turning domestic and campus sewage into sparkling clean water for cooling towers and landscaping.',
     fullDescription: 'The AF-STP-150 is a factory-assembled, containerized sewage treatment plant designed for silent, odor-free operation. Utilizing high-efficiency aeration and compact lamella settling, it reliably achieves BOD < 10 mg/L and TSS < 10 mg/L to meet the latest NGT mandates.',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '150 KLD (6.25 m³/hr)',
       material: 'Heavy-Duty Epoxy Coated Mild Steel (MS) or Composite FRP Construction',
@@ -421,8 +421,8 @@ export const PRODUCTS: Product[] = [
     application: 'Major manufacturing industrial townships, smart city sectors, and SEZ campuses.',
     shortDescription: 'Industrial-grade 500 KLD SBR plant delivering high hydraulic surge resilience, automated biological nutrient removal, and sludge stabilization.',
     fullDescription: 'The AF-SBR-500 is engineered for large campus applications where wastewater generation varies between day and night shifts. Operating on programmable batch cycles (Fill, React, Settle, Decant, Idle), it provides automated biological nitrogen and phosphorus stripping.',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '500 KLD (21 m³/hr)',
       material: 'Civil Reinforced Concrete Basins / SS304 Internal Mechanicals',
@@ -567,8 +567,8 @@ export const PRODUCTS: Product[] = [
     application: 'Boiler feed water (<30 bar), electroplating, battery manufacturing, and chemical synthesis.',
     shortDescription: 'Industrial two-bed ion exchange DM plant with rubber-lined carbon steel vessels, auto-ejector chemical regeneration, and degasser tower.',
     fullDescription: 'The AF-DM-100 delivers high-purity demineralized water with conductivity < 10 µS/cm and silica < 0.1 ppm. Engineered with heavy-duty rubber-lined steel or composite FRP vessels and hydraulic ejectors for hydrochloric acid and caustic soda regeneration.',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '100 KLD (4,500 LPH Flow Rate; 45 m³ per Regeneration Cycle)',
       material: 'MSRL (Mild Steel Rubber Lined 4.5mm) / FRP Vessels, PVDF/PVC Piping',
@@ -603,8 +603,8 @@ export const PRODUCTS: Product[] = [
     application: 'High-pressure boiler makeup (>60 bar), pharmaceutical formulation, and electronic rinsing.',
     shortDescription: 'Mixed bed ion exchange polisher producing ultra-pure water with conductivity < 0.1 µS/cm and silica < 0.02 ppm.',
     fullDescription: 'The AF-MB-50 is installed downstream of two-bed DM plants or RO systems to remove residual ionic traces. Operating with nuclear-grade mixed cation-anion resins, it delivers resistivity up to 15-18 MΩ·cm.',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '50 KLD (2,500 LPH)',
       material: 'MSRL (Rubber Lined) / SS 316 Internal Strainers & Hub Laterals',
@@ -674,8 +674,8 @@ export const PRODUCTS: Product[] = [
     application: 'Raw water pre-treatment, cooling tower side-stream, and STP/ETP tertiary polishing.',
     shortDescription: 'Industrial multi-grade sand filter vessel with dual-media anthracite and graded silica sand for suspended solids reduction < 5 mg/L.',
     fullDescription: 'The AF-MGF-40 utilizes multi-layered graded media to trap coarse and fine particulates throughout the entire bed depth rather than just on the top layer. This allows high filtration velocities with minimal pressure drop and extended backwash intervals.',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '40 m³/hr (40,000 LPH Flow Rate)',
       material: 'MSRL (Mild Steel Rubber Lined) or Heavy Structural FRP Vessel (1600mm Dia)',
@@ -779,8 +779,8 @@ export const PRODUCTS: Product[] = [
     application: 'Low-pressure boiler feed, cooling tower make-up, textile wet processing, and laundry.',
     shortDescription: 'High-capacity industrial water softener with food-grade sodium-form cation resin and automated brine saturation tank.',
     fullDescription: 'The AF-SOFT-50 exchanges scale-forming Calcium (Ca²⁺) and Magnesium (Mg²⁺) hardness ions with soluble Sodium (Na⁺) ions. It guarantees zero hardness (< 5 ppm as CaCO3), preventing expensive boiler tube scale and cooling tower fouling.',
-    image: 'https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1541888946425-d0fbb18086f6?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1579684385127-1ef15d508118?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '50 m³/hr (150 m³ Operating Capacity per Regeneration @ 300 ppm Hardness)',
       material: 'Structural Composite FRP Vessel (1800mm Dia) / SS 304 Pipe Manifold',
@@ -852,9 +852,9 @@ export const PRODUCTS: Product[] = [
     application: 'Textile dyeing mills, specialty chemical units, API pharma, and electroplating plants.',
     shortDescription: 'Integrated 50 KLD ZLD system achieving >98% water recovery and solid salt crystallization in compliance with zero discharge norms.',
     fullDescription: 'The AF-ZLD-50 delivers a complete, balanced Zero Liquid Discharge system. It concentrates wastewater via Disc Tube RO (DTRO), vaporizes high-salinity brine in an energy-efficient Triple Effect Falling Film Evaporator, and crystallizes the remaining slurry into dry salts using an Agitated Thin Film Dryer (ATFD).',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80',
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=800&q=80',
     galleryImages: [
-      'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80',
+      'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80'
     ],
     specifications: {
@@ -922,8 +922,8 @@ export const PRODUCTS: Product[] = [
     application: 'Final stage salt recovery in ZLD systems, hazardous salt sludge drying, and chemical recovery.',
     shortDescription: 'Industrial vertical ATFD unit with rotating scraper blades for continuous conversion of concentrated slurry into free-flowing dry salt powder.',
     fullDescription: 'The AF-CRYS-30 is the ultimate drying phase of a ZLD plant. Concentrated brine slurry from MEE evaporators is distributed in a thin film along the inner heated shell. Rotating spring-loaded blades prevent scale adhesion and continuously scrape dry powder to the bottom bagging chute.',
-    image: 'https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1504917599217-d4dc5ebe6122?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1516937941344-00b4e0337589?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '30 KLD (1,250 LPH Slurry Input @ 30% Total Solids)',
       material: 'SS 316L / Hard-Chromed Shell with Alloy Scraper Blades',
@@ -957,8 +957,8 @@ export const PRODUCTS: Product[] = [
     application: 'Antiscalant, coagulant, polyelectrolyte, acid, caustic, and biocide injection.',
     shortDescription: 'Integrated dual-pump chemical dosing skid with HDPE solution preparation tank, slow-speed turbine agitator, and pulse-free flow regulation.',
     fullDescription: 'The AF-CDP-20 provides automated chemical metering for RO, ETP, and WTP systems. Featuring duty/standby electronic diaphragm metering pumps, calibration cylinders, pressure relief valves, and 4-20mA flow tracking, it delivers chemical injection with ±1% dosing accuracy.',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: 'Dual 20 LPH Diaphragm Pumps (Turn-down 100:1)',
       material: 'HDPE Chemical Tank (500L), SS 304 / PP Skid Frame, PVDF/PTFE Dosing Heads',
@@ -1023,8 +1023,8 @@ export const PRODUCTS: Product[] = [
     application: 'Industrial wastewater clarification, metal hydroxide settling, and river water turbidity removal.',
     shortDescription: 'Compact inclined plate clarifier providing the settling area of a 12-meter circular clarifier in an ultra-compact rectangular footprint.',
     fullDescription: 'The AF-CLAR-100 utilizes 60-degree inclined parallel PVC/SS lamella plates. By dividing the settling volume into shallow individual laminar flow channels, it drastically shortens particle settling distance, allowing compact and reliable solid-liquid separation.',
-    image: 'https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1509391365360-2e959784a276?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1500382017468-9049fed747ef?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '100 m³/hr (100,000 LPH)',
       material: 'Heavy Structural Carbon Steel with Epoxy Coating / PVC Lamella Plates',
@@ -1091,8 +1091,8 @@ export const PRODUCTS: Product[] = [
     application: 'Periodic cleaning and flux restoration for RO, NF, UF, and MBR membrane systems.',
     shortDescription: 'Turnkey mobile or stationary CIP skid with chemical tank, heating element, low-pressure high-flow recirculation pump, and 5-micron safety filter.',
     fullDescription: 'The AF-CIP-30 restores membrane performance degraded by mineral scaling, organic fouling, or bio-slime. It delivers controlled, low-pressure, high-velocity chemical solution circulation with temperature regulation.',
-    image: 'https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=800&q=80',
-    galleryImages: ['https://images.unsplash.com/photo-1581092335397-9583fe92d232?auto=format&fit=crop&w=1200&q=80'],
+    image: 'https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=800&q=80',
+    galleryImages: ['https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?auto=format&fit=crop&w=1200&q=80'],
     specifications: {
       capacity: '25 m³/hr Recirculation @ 3.5 bar',
       material: 'SS 304 Skid with SS 316 Chemical Tank (1000L) & PVDF/SS Valves',
