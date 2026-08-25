@@ -1,11 +1,66 @@
-<div align="center">
+# AquaForge — Industrial Water Treatment Solutions & RFQ Website
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+PROJECT NAME:
+AquaForge
 
-  <h1>Built with AI Studio</h2>
+CATEGORY:
+Industrial / Water Treatment
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+PROJECT TYPE:
+Industrial Water Treatment Solutions & RFQ Website
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+PLATFORMS:
+Responsive Web Application
 
-</div>
+SERVICES:
+UI/UX Design
+Web Development
+Industrial Website Development
+Product Catalog
+RFQ System
+Frontend Development
+
+PRIMARY ROUTE:
+/work/aquaforge
+
+DESCRIPTION:
+A modern industrial water-treatment website featuring a complete product catalog, engineering solutions, industry applications, project showcase, technical resources and an interactive RFQ workflow.
+
+KEY FEATURES:
+Industrial Product Catalog
+Product Details
+RFQ System
+Solution Pages
+Industry Pages
+Project Showcase
+Trust Strip
+Standards & Compliance
+Technical Resources
+FAQ
+Responsive Design
+Advanced Motion
+
+TECHNOLOGY:
+React
+TypeScript
+Vite
+Tailwind CSS
+Framer Motion
+
+BACKEND:
+None
+
+DATABASE:
+None
+
+API:
+None
+
+RFQ:
+Frontend Simulation
+
+DEPLOYMENT:
+GitHub → Vercel
+
+PORTFOLIO STATUS:
+Ready for Kardecode portfolio integration

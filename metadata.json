@@ -1,0 +1,6 @@
+{
+  "name": "AquaForge — Industrial Water Treatment Solutions",
+  "description": "Premium industrial water and wastewater treatment solutions, plant engineering, 30+ equipment catalog, and RFQ system for Indian industries.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
